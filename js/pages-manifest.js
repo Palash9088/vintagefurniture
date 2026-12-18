@@ -193,6 +193,12 @@ window.PAGE_MANIFEST = {
     "category": "marketing_automation"
   },
   {
+    "url": "abtasty/abtintegrationstaging.html",
+    "name": "abtasty / abtintegrationstaging",
+    "environment": "abtasty",
+    "category": "other"
+  },
+  {
     "url": "abtasty/abtklaviyo.html",
     "name": "abtasty / abtklaviyo",
     "environment": "abtasty",
